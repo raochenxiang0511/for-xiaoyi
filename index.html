@@ -1,0 +1,396 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff0f5">
+<title>小奕可爱鬼，今天也要开心呀 ♡</title>
+<style>
+:root {
+  --pink:#e994b4;
+  --deep:#a9587b;
+  --ink:#805b70;
+  --paper:#fffafc;
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  margin:0;
+  background:linear-gradient(145deg,#fff0f6,#fff9ef,#fceaf3);
+  font-family:"Microsoft YaHei","PingFang SC",sans-serif;
+  color:var(--ink);
+  overflow-x:hidden;
+}
+main {
+  max-width:530px;
+  margin:auto;
+  padding:20px 17px 70px;
+}
+.hero {
+  text-align:center;
+  padding:65px 5px 30px;
+}
+.eyebrow {
+  font-size:11px;
+  letter-spacing:3px;
+  color:#c586a3;
+}
+h1 {
+  color:var(--deep);
+  font-size:33px;
+  line-height:1.55;
+  margin:20px 0;
+}
+h2 { color:var(--deep);font-size:23px; }
+p { font-size:15px;line-height:2.15; }
+.muted { color:#ad8397; }
+.card {
+  background:rgba(255,255,255,.87);
+  border:1px solid white;
+  border-radius:28px;
+  padding:27px 21px;
+  margin:24px 0;
+  text-align:center;
+  box-shadow:0 12px 32px #d98fa422;
+}
+.animal {
+  display:inline-block;
+  font-size:68px;
+  animation:bob 3s ease-in-out infinite;
+}
+@keyframes bob {
+  0%,100% {transform:translateY(0) rotate(-5deg);}
+  50% {transform:translateY(-9px) rotate(5deg);}
+}
+button {
+  background:linear-gradient(120deg,#f2a9c1,#df85a9);
+  border:0;
+  color:white;
+  font-size:15px;
+  font-weight:bold;
+  border-radius:30px;
+  padding:15px 25px;
+  margin:8px 4px;
+  cursor:pointer;
+  box-shadow:0 8px 20px #e99cba55;
+  transition:transform .2s;
+}
+button:active {transform:scale(.95);}
+.gallery {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:13px;
+  margin-top:20px;
+}
+.photo {
+  background:#fff9fc;
+  border-radius:19px;
+  padding:7px;
+  overflow:hidden;
+}
+.photo img {
+  display:block;
+  width:100%;
+  height:165px;
+  object-fit:cover;
+  border-radius:14px;
+  background:#f9dbe8;
+}
+.photo span {
+  display:block;
+  font-size:12px;
+  padding:10px 2px 5px;
+}
+.note {
+  background:#fff1f7;
+  padding:20px;
+  border-radius:19px;
+  min-height:100px;
+  line-height:2;
+}
+.letter {
+  background:#fff9fc;
+  border-left:4px solid #eea9c3;
+  border-radius:13px;
+  padding:21px;
+  text-align:left;
+}
+.letter p { margin:12px 0; }
+#gift {display:none;}
+.float {
+  position:fixed;
+  pointer-events:none;
+  z-index:99;
+  animation:rise 3.3s ease-out forwards;
+}
+@keyframes rise {
+  from {opacity:1;transform:translateY(0) rotate(0);}
+  to {opacity:0;transform:translateY(-220px) rotate(30deg);}
+}
+footer {
+  text-align:center;
+  color:#bb8fa2;
+  font-size:12px;
+  line-height:2;
+  padding-top:25px;
+}
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation:none!important;
+    scroll-behavior:auto!important;
+  }
+}
+</style>
+</head>
+<body>
+
+<main>
+<section class="hero">
+  <div class="eyebrow">ONLY FOR YOU ♡</div>
+  <div class="animal">🐱🎀</div>
+  <h1>小奕可爱鬼！<br>有人偷偷来哄你啦 ♡</h1>
+  <p class="muted">
+    听说有个超级可爱的小朋友<br>
+    因为剪头发不开心了……
+  </p>
+  <p>所以我悄悄准备了一点小惊喜 💗</p>
+  <button onclick="go('hug')">拆开我的安慰 💌</button>
+</section>
+
+<section class="card" id="hug">
+  <div class="animal">🐶💗</div>
+  <h2>先抱抱小奕可爱鬼</h2>
+  <p>
+    听说你的头发没有剪成想要的样子。<br>
+    本来开开心心去剪头发，<br>
+    结果一照镜子，心情就不好了。
+  </p>
+  <p>
+    哎呀，光是想想就觉得委屈。<br>
+    要是我在旁边的话，<br>
+    一定先给你递上一杯甜甜的奶茶，<br>
+    然后陪你吐槽一下这个发型。
+  </p>
+  <p><b>难过可以，但不许觉得自己不可爱哦。</b></p>
+  <p>因为在我这里，小奕可爱鬼的可爱值<br>一直都是满分！</p>
+</section>
+
+<section class="card">
+  <div class="animal">🐷🌷</div>
+  <h2>小猪有个秘密要告诉你</h2>
+  <p>
+    头发剪短了，还会慢慢长长。<br>
+    但你的可爱可不是头发决定的呀。
+  </p>
+  <p>
+    你笑起来的样子，<br>
+    你说话时的小表情，<br>
+    还有你那些奇奇怪怪又可爱的小想法……
+  </p>
+  <p>这些才是你特别的地方。</p>
+  <p><b>所以就算发型暂时不听话，<br>小奕也依旧是可爱鬼本人！</b></p>
+</section>
+
+<section class="card">
+  <h2>🐾 小奕专属萌宠安慰团</h2>
+  <p>听说你不开心，大家都跑来啦！</p>
+  <div class="gallery">
+    <div class="photo">
+      <img loading="lazy"
+        src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=500&auto=format&fit=crop&q=80"
+        alt="可爱猫猫">
+      <span>🐱 猫猫：小奕最可爱！</span>
+    </div>
+    <div class="photo">
+      <img loading="lazy"
+        src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=500&auto=format&fit=crop&q=80"
+        alt="金毛狗狗">
+      <span>🐶 狗狗：给你抱抱！</span>
+    </div>
+    <div class="photo">
+      <img loading="lazy"
+        src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?w=500&auto=format&fit=crop&q=80"
+        alt="小猪">
+      <span>🐷 猪猪：不许自卑！</span>
+    </div>
+    <div class="photo">
+      <img loading="lazy"
+        src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=500&auto=format&fit=crop&q=80"
+        alt="小兔兔">
+      <span>🐰 兔兔：摸摸头！</span>
+    </div>
+    <div class="photo">
+      <img loading="lazy"
+        src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=500&auto=format&fit=crop&q=80"
+        alt="小猫">
+      <span>🐈 喵喵：要开心哦！</span>
+    </div>
+    <div class="photo">
+      <img loading="lazy"
+        src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=500&auto=format&fit=crop&q=80"
+        alt="小狗们">
+      <span>🐕 汪汪：陪你一起等头发长长！</span>
+    </div>
+  </div>
+  <p class="muted" style="font-size:12px">
+    小动物照片需要联网加载 ♡
+  </p>
+</section>
+
+<section class="card">
+  <div class="animal">💌</div>
+  <h2>小奕专属夸夸机</h2>
+  <p>据说点击下面的按钮，心情会变甜一点点。</p>
+  <div class="note" id="compliment">
+    今天的第一句夸夸：<br>
+    小奕可爱鬼，你真的很特别呀 ♡
+  </div>
+  <button onclick="newCompliment()">再夸夸我嘛 💕</button>
+</section>
+
+<section class="card">
+  <div class="animal">🐱🌸</div>
+  <h2>有些话，想悄悄告诉小奕</h2>
+  <div class="letter">
+    <p>To：小奕可爱鬼</p>
+    <p>其实呀，我知道你为什么会难过。</p>
+    <p>因为你很期待自己变得更漂亮，结果却没有得到想象中的样子。</p>
+    <p>但是你知道吗？</p>
+    <p>我觉得一个人好不好看，从来都不只是头发决定的。</p>
+    <p>就像你呀。</p>
+    <p>你有自己的小脾气，也有可可爱爱的一面。你开心的时候很有感染力，偶尔不开心的时候，也让人忍不住想哄一哄。</p>
+    <p>我还挺喜欢看你开开心心的样子的。</p>
+    <p>所以这次发型不满意，就允许自己失落一会儿吧。等心情好一点，我们再慢慢想办法。</p>
+    <p>可以试试可爱的小发夹，可以戴喜欢的帽子，也可以等它一点一点长长。</p>
+    <p>反正不管怎么样，你还是你呀。</p>
+    <p><b>而我觉得，小奕本来就已经很好看了。</b></p>
+    <p>嗯……这句话不是为了哄你才说的。</p>
+    <p>是真的。♡</p>
+  </div>
+</section>
+
+<section class="card">
+  <div class="animal">🌈</div>
+  <h2>小奕今天的小任务</h2>
+  <p>
+    今天可以先不喜欢自己的新发型，<br>
+    但记得好好吃饭，好好休息。<br>
+    想吃甜甜的东西就吃一点，<br>
+    想看可爱的小动物就多看几只。
+  </p>
+  <p>
+    然后等某一天，<br>
+    你突然发现头发又长长了一点，<br>
+    说不定就会想起今天这个<br>
+    有点傻傻、但很认真哄你的网页。
+  </p>
+</section>
+
+<section class="card">
+  <div class="animal">🎁</div>
+  <h2>最后一份礼物</h2>
+  <p>小奕可爱鬼，请查收你的神秘礼物！</p>
+  <button onclick="openGift()">点击拆礼物 💝</button>
+  <div id="gift">
+    <h2>✨ 永久可爱认证书 ✨</h2>
+    <div class="note">
+      <b>被认证人：小奕可爱鬼</b><br>
+      可爱指数：∞ / 100<br>
+      甜度等级：超标！<br>
+      发型影响：0%<br>
+      有效期限：永远 ♡
+    </div>
+    <p>
+      经猫猫狗狗小猪一致决定：<br>
+      无论头发长一点、短一点，<br>
+      小奕都是独一无二的可爱鬼。
+    </p>
+    <p><b>偷偷补充一句：<br>在某个人眼里，你好像一直都很特别哦。</b></p>
+    <div class="animal">🐱🐶🐷</div>
+  </div>
+</section>
+
+<footer>
+  致小奕可爱鬼 ♡<br>
+  希望你的每一天，都比昨天甜一点。<br>
+  Made with a little extra care 💗
+</footer>
+</main>
+
+<script>
+function go(id) {
+  document.getElementById(id).scrollIntoView({
+    behavior:"smooth",
+    block:"start"
+  });
+}
+
+const lines = [
+  "小奕可爱鬼，你笑起来真的很好看呀！",
+  "发型只是暂时的，可爱是永久的 ♡",
+  "今天的小奕也值得被偏爱。",
+  "猫猫说：小奕是世界上最可爱的两脚兽！",
+  "狗狗说：无论什么发型，都想冲过去抱抱你！",
+  "猪猪说：别不开心啦，你已经很漂亮啦！",
+  "你的可爱，根本不是头发能决定的。",
+  "如果今天心情不好，那就多收一点我的关心。",
+  "有时候真想把所有开心的事情都分给你。",
+  "你知道吗？有人很喜欢看到你笑。",
+  "小奕不用每一天都完美，也值得被喜欢。",
+  "头发会慢慢长长，好心情也会慢慢回来。",
+  "小奕可爱鬼，请对自己温柔一点点。",
+  "偷偷告诉你，你比你想象中还要特别。",
+  "如果可以，希望今天的你多笑一次。",
+  "你只要做自己，就已经很可爱啦。"
+];
+
+let remaining = [];
+function newCompliment() {
+  if (!remaining.length) {
+    remaining = lines.map((_,i)=>i);
+    for(let i=remaining.length-1;i>0;i--){
+      const j=Math.floor(Math.random()*(i+1));
+      [remaining[i],remaining[j]]=[remaining[j],remaining[i]];
+    }
+  }
+  const index=remaining.pop();
+  document.getElementById("compliment").textContent=lines[index];
+  hearts(15);
+}
+
+const reduced=window.matchMedia(
+  "(prefers-reduced-motion: reduce)"
+).matches;
+
+function hearts(count) {
+  if(reduced)return;
+  const shapes=["💗","💕","✨","🌸","🎀","💖"];
+  for(let i=0;i<count;i++){
+    const el=document.createElement("span");
+    el.className="float";
+    el.textContent=shapes[Math.floor(Math.random()*shapes.length)];
+    el.style.left=(5+Math.random()*90)+"vw";
+    el.style.top=(35+Math.random()*55)+"vh";
+    el.style.fontSize=(16+Math.random()*17)+"px";
+    el.style.animationDelay=(Math.random()*.5)+"s";
+    document.body.appendChild(el);
+    setTimeout(()=>el.remove(),4000);
+  }
+}
+
+function openGift() {
+  const gift=document.getElementById("gift");
+  gift.style.display="block";
+  hearts(45);
+  setTimeout(()=>gift.scrollIntoView({
+    behavior:"smooth",block:"center"
+  }),120);
+}
+
+if(!reduced){
+  setInterval(()=>hearts(1),2100);
+}
+</script>
+</body>
+</html>
